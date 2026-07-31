@@ -1,0 +1,304 @@
+@import url('https://googleapis.com');
+
+$bg-color: #4A2834;
+$text-color: #E2A0B4;
+$info-bg-color: #A39659;
+$content-bg-white: #FFFFFF;
+$content-bg-gray: #EAEAEA;
+$text-dark-gray: #707070;
+$text-black: #1A1A1A;
+$container-width: 1440px;
+$padding-side: 60px;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero-container {
+  max-width: $container-width;
+  margin: 0 auto;
+  background-color: $bg-color;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  .header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 $padding-side;
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+
+      a {
+        color: $text-color;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 400;
+        transition: opacity 0.2s ease;
+
+        &:hover {
+          opacity: 0.8;
+        }
+      }
+    }
+
+    .logo {
+      color: $text-color;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+
+      img {
+        width: 24px;
+        height: 24px;
+        transition: transform 0.2s ease;
+
+        &:hover {
+          transform: scale(1.1);
+        }
+      }
+    }
+  }
+
+  .hero-image-wrapper {
+    padding: 0 $padding-side $padding-side $padding-side;
+    width: 100%;
+    box-sizing: border-box;
+
+    .hero-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+  }
+
+  .about-section {
+    background-color: $content-bg-white;
+    padding: 100px 220px;
+    text-align: center;
+
+    .section-subtitle {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 20px;
+      color: $text-black;
+      margin-bottom: 25px;
+    }
+
+    .about-text {
+      font-size: 28px;
+      line-height: 1.6;
+      color: #333333;
+      font-weight: 400;
+      margin: 0;
+
+      span {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+      }
+    }
+  }
+
+  .menu-section {
+    background-color: $content-bg-gray;
+    padding: 100px $padding-side;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+
+    .menu-left {
+      width: 40%;
+
+      .section-subtitle {
+        font-family: 'Playfair Display', serif;
+        font-size: 18px;
+        color: $text-dark-gray;
+        margin-bottom: 20px;
+      }
+
+      .menu-lead {
+        font-size: 32px;
+        line-height: 1.4;
+        color: $text-dark-gray;
+        margin-bottom: 40px;
+      }
+
+      .menu-tabs {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 340px;
+
+        .tab-btn {
+          background: transparent;
+          border: 1px solid $text-dark-gray;
+          padding: 18px;
+          font-size: 14px;
+          color: $text-dark-gray;
+          cursor: pointer;
+          text-align: center;
+          transition: all 0.3s ease;
+
+          &:hover, &.active {
+            background-color: #615E58;
+            color: $content-bg-white;
+            border-color: #615E58;
+          }
+        }
+      }
+    }
+
+    img.logo {
+      width: 60%;
+      max-width: 600px;
+      height: auto;
+      display: block;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+  }
+
+  .gallery-section {
+    background-color: $content-bg-white;
+    padding: 100px $padding-side;
+    display: flex;
+    gap: 30px;
+
+    .gallery-left {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .gallery-right {
+      width: 50%;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+  }
+
+  .info-section {
+    background-color: $info-bg-color;
+    padding: 100px $padding-side;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+
+    .info-column {
+      flex: 1;
+      max-width: 300px;
+
+      h4 {
+        color: $content-bg-white;
+        font-size: 16px;
+        font-weight: 700;
+        margin-top: 0;
+        margin-bottom: 25px;
+        text-transform: capitalize;
+      }
+
+      p {
+        color: $content-bg-white;
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 0 0 4px 0;
+        font-weight: 400;
+
+        &.time-slot {
+          margin-bottom: 25px;
+          display: block;
+        }
+      }
+    }
+  }
+
+  .main-footer {
+    width: 100%;
+
+    .footer-top {
+      background-color: $bg-color;
+      padding: 120px $padding-side;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 100px;
+
+      .footer-brand {
+        font-family: 'Playfair Display', serif;
+        font-size: 48px;
+        font-weight: 400;
+        line-height: 1.2;
+        color: $text-color;
+        width: 40%;
+      }
+
+      .footer-description {
+        font-size: 16px;
+        line-height: 1.8;
+        color: rgba($text-color, 0.7);
+        width: 60%;
+      }
+    }
+
+    .footer-bottom {
+      background-color: $content-bg-white;
+      padding: 60px $padding-side;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+
+      .footer-links-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px 30px;
+        max-width: 800px;
+
+        a {
+          color: $text-dark-gray;
+          text-decoration: none;
+          font-size: 14px;
+          font-weight: 500;
+          transition: color 0.2s ease;
+
+          &:hover {
+            color: $text-black;
+          }
+        }
+      }
+
+      .footer-credits {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        font-size: 12px;
+        color: #999999;
+      }
+    }
+  }
+}
